@@ -150,4 +150,5 @@ add_rl_library(Hooks
   "hook/ProfilePage.cpp"
 )
 
-setup_geode_mod(RatedLayouts LINK_TYPE PRIVATE)
+setup_geode_mod(RatedLayouts)
+
