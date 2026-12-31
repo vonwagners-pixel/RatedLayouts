@@ -31,7 +31,7 @@ else()
   message(STATUS "Found Geode: $ENV{GEODE_SDK}")
 endif()
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
-CPMAddPackage("gh:GlobedGD/argon@1.5.1")
+CPMAddPackage("gh:GlobedGD/argon@2.0.1")
 CPMAddPackage("gh:dankmeme01/cue#211f644")
 CPMAddPackage("gh:greg7mdp/gtl#f35ce6f")
 
