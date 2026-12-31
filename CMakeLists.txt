@@ -31,7 +31,7 @@ else()
   message(STATUS "Found Geode: $ENV{GEODE_SDK}")
 endif()
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
-
+CPMAddPackage("gh:GlobedGD/argon@1.5.1")
 CPMAddPackage("gh:dankmeme01/cue#211f644")
 CPMAddPackage("gh:greg7mdp/gtl#f35ce6f")
 
@@ -43,7 +43,7 @@ configure_file(
 
 add_library(RatedLayouts SHARED src/main.cpp)
 target_include_directories(RatedLayouts PUBLIC "src" "src/include" "$ENV{GEODE_SDK}/loader/include")
-target_link_libraries(RatedLayouts PUBLIC mat-json GeodeResult cue gtl)
+target_link_libraries(RatedLayouts PUBLIC mat-json GeodeResult argon cue gtl)
 if(RL_DEV)
   target_compile_definitions(RatedLayouts PUBLIC RL_DEV=1)
 endif(RL_DEV)
